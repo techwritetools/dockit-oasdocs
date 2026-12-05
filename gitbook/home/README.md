@@ -36,6 +36,6 @@ layout:
 | **[Getting Started](https://techwritingtools.gitbook.io/dockit/documentation)** | Requirements, installation, supported formats, and the dual-sidebar workspace layout. |
 | **[Navigate & Edit Specs](https://techwritingtools.gitbook.io/dockit/documentation/navigate-and-edit)** | OpenAPI Outline, Search, Recursive Reference Graph, Summary chart, and safe inline leaf editing. |
 | **[Preview & Export](https://techwritingtools.gitbook.io/dockit/documentation/preview-and-export)** | Native Scalar OpenAPI Preview, standalone HTML export, public spec export, JSON ↔ YAML conversion, and code snippets. |
-| **[Validate, Lint & Prose Checks](https://techwritingtools.gitbook.io/dockit/documentation/quality-checks)** | Schema validation, Spectral & 19 `dockit-*` governance rules, Vale prose styles, spell checking, Audit Reports, and Description Changelogs. |
+| **[OpenAPI Quality Assurance](https://techwritingtools.gitbook.io/dockit/documentation/quality-checks)** | Schema validation, Spectral & 19 `dockit-*` governance rules, Vale prose styles, spell checking, Audit Reports, and Description Changelogs. |
 | **[Settings & Commands Reference](https://techwritingtools.gitbook.io/dockit/documentation/reference)** | Complete reference for all `dockit.*` settings and Command Palette commands. |
 | **[Troubleshooting & Changelog](https://techwritingtools.gitbook.io/dockit/documentation/troubleshooting)** | Common fixes, performance tips for large specs, and release notes. |
