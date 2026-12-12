@@ -7,7 +7,7 @@ icon: shield-check
 
 DocKit runs all quality checks in a background worker thread and consolidates findings into **DocKit: Inspector → All Issues** as well as the VS Code **Problems** panel.
 
-Each finding is tagged with its category:
+Each finding is tagged with its category and normalized severity indicator (`🔴 Error`, `🟡 Warning`, `🔵 Info`, `💡 Hint`):
 
 * **`[OAS/Schema]`** — Structural OpenAPI / Swagger schema validation (`@scalar/openapi-parser`) and deprecation notices.
 * **`[OAS/Lint]`** — Spectral OAS rules and DocKit governance rules (`dockit-*`).
@@ -37,5 +37,6 @@ Click the **Export Issues Report** icon in the **All Issues** view title bar (or
 Run **DocKit: Generate Changelog** (`dockit.generateChangelog`) to compare the active OpenAPI spec against an earlier baseline file:
 
 1. Select a baseline `.yaml`, `.yml`, `.json`, or `.jsonc` OpenAPI file from the file picker.
-2. DocKit generates a structured Markdown document with word-level prose diffs (`summary` and `description` changes) grouped by endpoint/tag.
-3. **Schema Bubbling:** Edits to reusable component schemas and nested properties automatically bubble up to every referencing operation with full breadcrumb trails (e.g., `Pet → NewPet → POST /pets`).
+2. Optionally filter which **Tags** and **Element Types** to include in the output.
+3. DocKit generates a structured Markdown document with word-level prose diffs (`summary` and `description` changes) organized by `Tag → Endpoint → Fields`.
+4. **Schema Bubbling:** Edits to reusable component schemas and nested properties automatically bubble up to every referencing operation with full breadcrumb trails (e.g., `Pet → NewPet → POST /pets`).

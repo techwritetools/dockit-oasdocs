@@ -25,11 +25,11 @@ Run **DocKit: Open OpenAPI Preview** (`dockit.openPreview`) from the editor titl
 
 ## Export Standalone HTML Documentation
 
-Run **DocKit: Export OpenAPI Documentation (HTML)** (`dockit.exportPreviewHtml`) from the editor title bar or Command Palette to generate a shareable HTML documentation portal for your API:
+Run **DocKit: Export OpenAPI Documentation (HTML)** (`dockit.exportPreviewHtml`) from the preview toolbar, editor title bar, or Command Palette to generate a shareable HTML documentation portal for your API:
 
 * **Offline Bundle:** Embeds the Scalar runtime directly into a single self-contained `.html` file that works with zero internet access.
+* **Public-Only Offline Bundle:** When internal markers (`x-internal`) are present, optionally strip internal endpoints and unused components to produce a public-facing offline `.html` file.
 * **Lightweight CDN Bundle:** Produces a minimal (~50 KB) `.html` file that loads Scalar from jsDelivr CDN.
-* **Internal Endpoint Stripping:** Optionally strip internal endpoints before exporting.
 
 <figure><img src=".gitbook/assets/dockit-export.gif" alt="DocKit Standalone HTML Export dialog"><figcaption>Exported interactive documentation viewed in a browser</figcaption></figure>
 

@@ -58,8 +58,9 @@ Before editing or removing a shared schema, parameter, or response, inspect its 
 2. Inspect the two multi-hop dependency trees:
    * **Depends On (Downstream):** Nested schemas and components referenced by the selected item.
    * **Used By / Impact (Upstream):** Every schema and API operation (including webhooks) that depends on the selected item, traced recursively.
-3. **Cycle Detection:** Recursive/self-referential schemas are detected automatically and marked without infinite loops.
-4. Click any node in either tree to jump directly to its definition (`dockit.revealPointer`).
+3. **Cycle Detection:** Recursive/self-referential schemas are detected automatically, labeled `(circular)`, and terminated without infinite loops.
+4. **Breadcrumb Navigation:** When drilling into a component from an operation, a `Back to <Operation>` node lets you jump back to the enclosing operation.
+5. Click any direct or nested node in either tree to jump directly to its definition (`dockit.revealPointer`).
 
 ---
 
@@ -68,7 +69,7 @@ Before editing or removing a shared schema, parameter, or response, inspect its 
 Located in **DocKit: Inspector → Summary**, this panel shows contextual details for the currently selected node:
 
 * Object property counts and child statistics.
-* **Schema Type Distribution:** An interactive donut chart breaking down property types (`string`, `integer`, `object`, `array`, `boolean`, and OpenAPI 3.1 union types).
+* **Schema Type Distribution:** An interactive donut chart breaking down property types (`string`, `integer`, `object`, `array`, `boolean`, and OpenAPI 3.1 union types). The Inspector also formats OpenAPI 3.1 polymorphic type arrays (e.g., `string | null`) and OpenAPI 3.0 `nullable: true` schemas with a `(nullable)` suffix.
 * Incoming and outgoing `$ref` counts.
 
 ---

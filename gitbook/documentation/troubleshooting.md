@@ -50,8 +50,9 @@ All CPU-intensive validation, Spectral linting, and prose checks run in a dedica
 ### Highlights in v0.5.0
 
 * **Native Modern OpenAPI Preview** powered by an offline bundled Scalar API Reference with VS Code theme tokens, bi-directional editor sync, and inline audit warning badges.
-* **Standalone HTML Documentation Export** (offline self-contained bundle or lightweight CDN bundle).
-* **Description Changelog with Schema Bubbling** (`DocKit: Generate Changelog`).
+* **Standalone HTML Documentation Export** (offline self-contained bundle, public-only offline bundle stripping `x-internal` endpoints, or lightweight CDN bundle).
+* **Description Changelog with Schema Bubbling** (`DocKit: Generate Changelog`) with word-level prose diffing and interactive tag/element filtering.
 * **Issues & Audit Report** (`DocKit: Generate Issues & Audit Report`) with interactive filtering and API Quality Health Score.
-* **Recursive Reference Graph** with multi-hop Upstream/Downstream trees and cycle detection.
-* **Configurable Spell Checking** (`dockit.spellCheck.enabled` toggle) and **OpenAPI 3.1 `webhooks`** support across Outline, Reference Graph, Public Export, and Validation.
+* **Recursive Reference Graph** with multi-hop Upstream/Downstream trees, `(circular)` cycle detection, and `Back to <Operation>` breadcrumb navigation.
+* **Configurable Spell Checking** (`dockit.spellCheck.enabled` toggle with immediate diagnostic refresh) and **OpenAPI 3.1 `webhooks` & polymorphic type/nullable** support across Outline, Inspector, Reference Graph, Public Export, and Validation.
+* **Sanitized Audit Error Messages & Normalized Severities:** Fixed `[object Object]` error messages in schema validation and Spectral linting, and standardized `[Prose/*]` / `[OAS/*]` category tags and severity badges.
