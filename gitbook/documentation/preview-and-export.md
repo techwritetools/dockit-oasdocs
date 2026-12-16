@@ -16,6 +16,7 @@ Run **DocKit: Open OpenAPI Preview** (`dockit.openPreview`) from the editor titl
 * **VS Code Theme Integration:** Styled automatically with your active VS Code light or dark theme tokens.
 * **Bi-Directional Sync:** Selecting an endpoint in the editor or Outline scrolls the preview to that operation, and updates automatically as you edit.
 * **Inline Audit Badges:** Surfaces validation and quality warning badges directly alongside operations in the preview.
+* **In-Editor "Try It Out" Request Runner:** Click **Try It Out** on any operation bar in the preview to send live HTTP requests through the VS Code extension host (supporting `localhost` and staging URLs, Bearer / API-Key / Basic auth injection, path/query/header parameters, and sample request bodies).
 
 <figure><img src=".gitbook/assets/dockit-preview.gif" alt="DocKit Native OpenAPI Preview in split view"><figcaption>Side-by-side OpenAPI Preview powered by Scalar</figcaption></figure>
 
@@ -55,4 +56,4 @@ Run **DocKit: Convert OAS (JSON ↔ YAML)** (`dockit.convert`) to convert the ac
 
 ## Generate Code Snippets
 
-Select any operation in the **OpenAPI Outline** (or place your cursor inside an operation) and run **DocKit: Generate Code Snippets** (`dockit.generateSnippets`) to generate ready-to-run **cURL** and **Python (`requests`)** examples using the operation's method, server URL, path, headers, and request body schema.
+Select any operation in the **OpenAPI Outline** (or place your cursor inside an operation) and run **DocKit: Generate Code Snippets** (`dockit.generateSnippets`) to generate ready-to-run request snippets in **cURL**, **Python (`requests`)**, **TypeScript / JavaScript (`fetch`)**, **Go (`net/http`)**, **Java (`HttpClient`)**, and **C# (`HttpClient`)** using the operation's method, server URL, path, headers, and request body schema.

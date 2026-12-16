@@ -32,11 +32,11 @@ Click the **Export Issues Report** icon in the **All Issues** view title bar (or
 
 ---
 
-## 2. Description Changelog (with Schema Bubbling)
+## 2. Structural & Description Changelog (with Schema Bubbling)
 
-Run **DocKit: Generate Changelog** (`dockit.generateChangelog`) to compare the active OpenAPI spec against an earlier baseline file:
+Run **DocKit: Generate Changelog** (`dockit.generateChangelog`) to compare the active OpenAPI spec against either a **local baseline file** or a **Git ref** (`main`, tag, or commit SHA):
 
-1. Select a baseline `.yaml`, `.yml`, `.json`, or `.jsonc` OpenAPI file from the file picker.
-2. Optionally filter which **Tags** and **Element Types** to include in the output.
-3. DocKit generates a structured Markdown document with word-level prose diffs (`summary` and `description` changes) organized by `Tag → Endpoint → Fields`.
-4. **Schema Bubbling:** Edits to reusable component schemas and nested properties automatically bubble up to every referencing operation with full breadcrumb trails (e.g., `Pet → NewPet → POST /pets`).
+1. Choose a baseline source: **Select Local OpenAPI File...** or **Compare Against Git Ref...**.
+2. Filter which **Tags** and **Change Types** (Structural & Breaking-Change Diff, Summaries & Descriptions, Parameters/Responses, Nested Schema Bubbled Changes) to include.
+3. **Structural & Breaking-Change Diff:** DocKit's built-in diff engine categorizes API contract changes (removed endpoints, new required parameters/fields, narrowed types/enums, tightened constraints, removed `2xx` responses) into **🔴 Breaking**, **🟡 Potentially Breaking**, and **🟢 Non-Breaking**—100% locally with zero external tools.
+4. **Word-Level Prose Diffs & Schema Bubbling:** DocKit generates word-level `summary` and `description` diffs organized by `Tag → Endpoint → Fields`, and edits to reusable component schemas automatically bubble up to every referencing operation with full breadcrumb trails (e.g., `Pet → NewPet → POST /pets`).

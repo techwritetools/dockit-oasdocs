@@ -42,14 +42,14 @@ Open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`) and search for **DocKi
 | **DocKit: Open OpenAPI Preview** | `dockit.openPreview` | Open the live Scalar API Reference preview panel. |
 | **DocKit: Export OpenAPI Documentation (HTML)** | `dockit.exportPreviewHtml` | Export standalone offline or CDN HTML documentation. |
 | **DocKit: Export Public Spec (Remove Internal Endpoints)** | `dockit.exportPublicSpec` | Strip internal endpoints and write a `.public` spec file. |
-| **DocKit: Generate Changelog** | `dockit.generateChangelog` | Diff prose descriptions against a baseline spec with schema bubbling. |
+| **DocKit: Generate Changelog** | `dockit.generateChangelog` | Diff structural contract changes and prose descriptions against a file or Git ref. |
 | **DocKit: Generate Issues & Audit Report** | `dockit.exportIssuesReport` | Export filtered diagnostics and Health Score to Markdown. |
 | **DocKit: Validate OpenAPI Document** | `dockit.validate` | Run structural OpenAPI/Swagger validation on demand. |
 | **DocKit: Lint OAS File** | `dockit.lint` | Run enabled Spectral and `dockit-*` governance rules on demand. |
 | **DocKit: Open Rules Reference** | `dockit.openRulesReference` | Open the browsable catalog of all linting and style rules. |
 | **DocKit: Check Spelling** | `dockit.checkSpelling` | Run spelling and enabled prose style checks on demand. |
 | **DocKit: Convert OAS (JSON ↔ YAML)** | `dockit.convert` | Convert the active spec between JSON and YAML. |
-| **DocKit: Generate Code Snippets** | `dockit.generateSnippets` | Generate cURL and Python (`requests`) snippets for an operation. |
+| **DocKit: Generate Code Snippets** | `dockit.generateSnippets` | Generate cURL, Python, JS/TS, Go, Java, and C# snippets for an operation. |
 | **DocKit: Edit Value** | `dockit.editValue` | Edit a scalar leaf value inline from the Outline. |
 | **DocKit: Refresh** | `dockit.refresh` | Re-parse the active specification and refresh all DocKit views. |
 | **DocKit: Show DocKit** | `dockit.showWorkspace` | Focus the DocKit primary sidebar. |

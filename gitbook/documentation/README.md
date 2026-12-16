@@ -1,5 +1,5 @@
 ---
-description: User Guide for DocKit v0.5.0
+description: User Guide for DocKit v0.6.0
 icon: rocket
 ---
 

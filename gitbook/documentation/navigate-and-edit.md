@@ -74,6 +74,17 @@ Located in **DocKit: Inspector → Summary**, this panel shows contextual detail
 
 ---
 
+## Editor `$ref` Navigation & OpenAPI IntelliSense
+
+DocKit enhances the VS Code text editor directly for `.json`, `.jsonc`, and `.yaml`/`.yml` specifications:
+
+* **`$ref` Go-to-Definition (`Ctrl+Click` / `F12`):** Click or press `F12` on any local `$ref` value (such as `#/components/schemas/Pet` or `#/definitions/Order`) to jump straight to its target declaration.
+* **Peek Definition (`Alt+F12`):** Inspect or review the target schema inline without leaving your current line.
+* **`$ref` Hover Previews:** Hover over any `$ref` value to see a summary card with the target component's type (including OpenAPI 3.1 type arrays and `nullable`), required fields, property list, enum values, and description.
+* **OpenAPI IntelliSense:** Trigger completions (`Ctrl+Space`) for version-aware OpenAPI `2.0` / `3.0` / `3.1` keys, scalar enum values (`type`, `in`, `style`, `scheme`), and `#/components/...` / `#/definitions/...` `$ref` paths.
+
+---
+
 ## Inline Leaf Editing
 
 Edit scalar values (`summary`, `description`, `title`, `version`, booleans, numbers) directly from the Outline without risking broken indentation or invalid JSON escaping:
